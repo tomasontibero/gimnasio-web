@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON GYM | Superá tus límites</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="logo">IRON<span>GYM</span></div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#planes">Planes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <!-- HERO / INICIO -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h1>ENTRENA DURO.<br><span>SIN EXCUSAS.</span></h1>
+      <p>Equipamiento de primer nivel, entrenadores certificados y un ambiente pensado para que alcances tu mejor versión.</p>
+      <a href="#planes" class="btn-primary">Ver Planes</a>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section">
+    <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Musculación</h3>
+        <p>Máquinas de última generación y sector de peso libre para entrenar fuerza e hipertrofia.</p>
+      </div>
+      <div class="card">
+        <h3>Entrenamiento Funcional</h3>
+        <p>Clases dinámicas en grupo para mejorar tu resistencia, agilidad y quema calórica.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Trainer</h3>
+        <p>Rutinas 100% personalizadas y seguimiento semanal según tus objetivos específicos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES -->
+  <section id="planes" class="section bg-alt">
+    <h2 class="section-title">Elegí tu <span>Plan</span></h2>
+    <div class="cards-grid">
+      <div class="plan-card">
+        <h3>Básico</h3>
+        <p class="price">$25.000<span>/mes</span></p>
+        <ul>
+          <li>✓ Acceso a sala de musculación</li>
+          <li>✓ Horario libre de lunes a viernes</li>
+          <li>✓ Vestuarios y duchas</li>
+        </ul>
+        <button class="btn-secondary" onclick="seleccionarPlan('Básico')">Elegir Plan</button>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="badge">Más Popular</div>
+        <h3>Full Access</h3>
+        <p class="price">$35.000<span>/mes</span></p>
+        <ul>
+          <li>✓ Musculación + Clases grupales</li>
+          <li>✓ Lunes a sábados sin límite</li>
+          <li>✓ Evaluación física inicial</li>
+        </ul>
+        <button class="btn-primary" onclick="seleccionarPlan('Full Access')">Elegir Plan</button>
+      </div>
+
+      <div class="plan-card">
+        <h3>Pro Trainer</h3>
+        <p class="price">$55.000<span>/mes</span></p>
+        <ul>
+          <li>✓ Todo lo del plan Full Access</li>
+          <li>✓ 2 sesiones/semana con entrenador</li>
+          <li>✓ Plan nutricional básico</li>
+        </ul>
+        <button class="btn-secondary" onclick="seleccionarPlan('Pro Trainer')">Elegir Plan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <h2 class="section-title">Empezá <span>Hoy</span></h2>
+    <form class="contact-form" id="contactForm">
+      <input type="text" id="nombre" placeholder="Tu nombre" required />
+      <input type="email" id="email" placeholder="Tu email" required />
+      <input type="text" id="planElegido" placeholder="Plan de interés (opcional)" />
+      <textarea id="mensaje" rows="4" placeholder="Contanos tu objetivo..."></textarea>
+      <button type="submit" class="btn-primary">Enviar Consulta</button>
+      <p id="formMessage" class="form-message"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 IRON GYM. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
